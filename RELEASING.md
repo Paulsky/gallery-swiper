@@ -98,3 +98,20 @@ and branch-push commands. Re-running the old workflow run uses its original
 commit, so it does not include a fix you have just pushed to `master`. Push the
 corrected tag to run the workflow with that fix. Use a new version for changes
 to an already published release.
+
+## Deploy to WordPress.org SVN
+
+After the `release` job succeeds, the `deploy-wp-org` job unpacks `product-gallery-swiper-for-woocommerce.zip`
+from the GitHub release and deploys it to WordPress.org SVN (`trunk` and `tags/X.Y.Z`) using
+`10up/action-wordpress-plugin-deploy`. Existing WordPress.org SVN `assets/` are left untouched.
+
+Configure these GitHub Actions secrets once (either as repository secrets or inside the `wordpress-org` environment):
+
+- `SVN_USERNAME`: your WordPress.org username
+- `SVN_PASSWORD`: your WordPress.org password
+
+Optional: add yourself as a required reviewer on the `wordpress-org` environment in GitHub repository settings
+if you want a one-click approval gate before SVN commits.
+
+To deploy an already published GitHub release tag (or test with a dry run), open **Actions → Release plugin → Run workflow**,
+enter the tag (for example `v1.9.1`), and optionally check **Dry run**.
