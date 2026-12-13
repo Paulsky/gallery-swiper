@@ -2,8 +2,8 @@
 Contributors: wijnbergdevelopments
 Tags: woocommerce, product gallery, slider, swiper
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 1.9.0
+Tested up to: 7.2
+Stable tag: 1.9.1
 Requires PHP: 8.0
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -83,6 +83,9 @@ Yes. Filter the script and style handles to return compatible Swiper assets that
 If either handle is not registered, the plugin falls back to its bundled Swiper asset.
 
 == Changelog ==
+= 1.9.1 =
+* Tested WordPress 7.2
+
 = 1.9.0 =
 * Updated Swiper from 12.2.0 to 14.3.0
 * Updated browser requirements to Chrome/Edge 110+, Firefox 110+, and Safari/iOS 16.4+

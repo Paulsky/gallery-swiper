@@ -16,14 +16,14 @@
  * Plugin Name:          Product Gallery Swiper for WooCommerce
  * Plugin URI:           https://products.wijnberg.dev
  * Description:          Enhances WooCommerce product images display on product listing sections, providing a responsive and touch-friendly swiper.
- * Version:              1.9.0
+ * Version:              1.9.1
  * Author:               Wijnberg Developments
  * License:              GPL-2.0+
  * License URI:          http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:          product-gallery-swiper-for-woocommerce
  * Domain Path:          /languages
  * Requires at least:    6.0
- * Tested up to:         7.1
+ * Tested up to:         7.2
  * Requires PHP:         8.0
  * WC requires at least: 7.0.0
  * WC tested up to:      11.2.1
@@ -40,7 +40,7 @@ if ( ! defined( 'WPINC' ) ) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'WDEVS_GALLERY_SWIPER_VERSION', '1.9.0' );
+define( 'WDEVS_GALLERY_SWIPER_VERSION', '1.9.1' );
 
 /**
  * The code that runs during plugin activation.
